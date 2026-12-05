@@ -1,1 +1,1 @@
-{"train_id":"875Z261E05","points":[[51.00673,-0.94114],[51.00673,-0.94114]],"calls":[],"origin":"Petersfield","destination":"Petersfield","operator":"South Western Railway","operator_code":"SW","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"875Z261E05","points":[[51.00673,-0.94114],[51.00673,-0.94114]],"calls":[],"origin":"Petersfield","destination":"Petersfield","operator":"South Western Railway","operator_code":"SW","delay_minutes":3,"where":"Left Petersfield","cancelled":false,"terminated":false}
