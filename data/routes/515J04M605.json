@@ -1,1 +1,1 @@
-{"train_id":"515J04M605","points":[[51.53949,0.0809]],"calls":[],"origin":"East Ham Elec Md","destination":"Barking Riverside","operator":"London Overground","operator_code":"LO","delay_minutes":1,"where":"At Barking","cancelled":false,"terminated":false}
+{"train_id":"515J04M605","points":[[51.53949,0.0809]],"calls":[],"origin":"East Ham Elec Md","destination":"Barking Riverside","operator":"London Overground","operator_code":"LO","delay_minutes":3,"where":"Left Ripple Lane West Junction","cancelled":false,"terminated":false}
