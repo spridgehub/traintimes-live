@@ -1,1 +1,1 @@
-{"train_id":"385H721L06","points":[[53.2972,-2.97701],[53.2972,-2.97701]],"calls":[],"origin":"Hooton","destination":"Hooton","operator":"Merseyrail","operator_code":"ME","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"385H721L06","points":[[53.2972,-2.97701],[53.2972,-2.97701]],"calls":[],"origin":"Hooton","destination":"Hooton","operator":"Merseyrail","operator_code":"ME","delay_minutes":6,"where":"Left Hooton","cancelled":false,"terminated":false}
