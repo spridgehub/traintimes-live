@@ -1,1 +1,1 @@
-{"train_id":"175K40M006","points":[[53.79563,-1.54803],[53.79563,-1.54803]],"calls":[],"origin":"Leeds","destination":"Leeds","operator":"TransPennine Express","operator_code":"TP","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"175K40M006","points":[[53.79563,-1.54803],[53.79563,-1.54803]],"calls":[],"origin":"Leeds","destination":"Leeds","operator":"TransPennine Express","operator_code":"TP","delay_minutes":4,"where":"Left Leeds","cancelled":false,"terminated":false}
