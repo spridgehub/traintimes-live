@@ -1,1 +1,1 @@
-{"train_id":"185A81MB06","points":[[53.79108,-1.7496],[53.79108,-1.7496]],"calls":[],"origin":"Bradford Interchange","destination":"Bradford Interchange","operator":"Grand Central","operator_code":"GC","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"185A81MB06","points":[[53.79108,-1.7496],[53.79108,-1.7496]],"calls":[],"origin":"Bradford Interchange","destination":"Bradford Interchange","operator":"Grand Central","operator_code":"GC","delay_minutes":1,"where":"Left Bradford Interchange","cancelled":false,"terminated":false}
