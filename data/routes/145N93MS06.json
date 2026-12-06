@@ -1,1 +1,1 @@
-{"train_id":"145N93MS06","points":[[54.90534,-1.3823]],"calls":[],"origin":"Sunderland","destination":"Ryhope Grange Sidings","operator":"Grand Central","operator_code":"GC","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"145N93MS06","points":[[54.90534,-1.3823]],"calls":[],"origin":"Sunderland","destination":"Ryhope Grange Sidings","operator":"Grand Central","operator_code":"GC","delay_minutes":0,"where":"Left Sunderland","cancelled":false,"terminated":false}
