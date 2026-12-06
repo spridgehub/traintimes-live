@@ -1,1 +1,1 @@
-{"train_id":"325T011006","points":[[53.40554,-2.16301]],"calls":[],"origin":"Stockport","destination":"Carmd (Carriage Engineering)","operator":"Northern","operator_code":"NT","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"325T011006","points":[[53.40554,-2.16301]],"calls":[],"origin":"Stockport","destination":"Carmd (Carriage Engineering)","operator":"Northern","operator_code":"NT","delay_minutes":0,"where":"Left Stockport","cancelled":false,"terminated":false}
