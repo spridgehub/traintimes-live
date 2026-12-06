@@ -1,1 +1,1 @@
-{"train_id":"405H82MG06","points":[[53.28394,-3.8091],[53.28394,-3.8091]],"calls":[],"origin":"Llandudno Junction","destination":"Llandudno Junction","operator":"Transport for Wales","operator_code":"AW","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"405H82MG06","points":[[53.28394,-3.8091],[53.28394,-3.8091]],"calls":[],"origin":"Llandudno Junction","destination":"Llandudno Junction","operator":"Transport for Wales","operator_code":"AW","delay_minutes":2,"where":"Left Llandudno Junction","cancelled":false,"terminated":false}
