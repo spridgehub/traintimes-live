@@ -1,0 +1,42 @@
+{
+ "id": "./now.html",
+ "name": "TrainTimes",
+ "short_name": "TrainTimes",
+ "description": "Live trains, platforms and delays, and every train on a map.",
+ "lang": "en-GB",
+ "start_url": "./now.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b0c0e",
+ "theme_color": "#0b0c0e",
+ "icons": [
+  {
+   "src": "assets/app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/app/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Live",
+   "url": "./now.html"
+  },
+  {
+   "name": "Map",
+   "url": "./map.html"
+  }
+ ]
+}
