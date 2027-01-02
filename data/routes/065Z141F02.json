@@ -1,1 +1,1 @@
-{"train_id":"065Z141F02","points":[[55.89259,-4.38629],[55.89259,-4.38629]],"calls":[],"origin":"Yoker","destination":"Yoker","operator":"ScotRail","operator_code":"SR","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"065Z141F02","points":[[55.89259,-4.38629],[55.89259,-4.38629]],"calls":[],"origin":"Yoker","destination":"Yoker","operator":"ScotRail","operator_code":"SR","delay_minutes":1,"where":"Left Yoker","cancelled":false,"terminated":false}
