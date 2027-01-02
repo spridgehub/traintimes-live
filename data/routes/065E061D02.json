@@ -1,1 +1,1 @@
-{"train_id":"065E061D02","points":[[55.85524,-4.12946],[55.85524,-4.12946]],"calls":[],"origin":"Garrowhill","destination":"Garrowhill","operator":"ScotRail","operator_code":"SR","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"065E061D02","points":[[55.85524,-4.12946],[55.85524,-4.12946]],"calls":[],"origin":"Garrowhill","destination":"Garrowhill","operator":"ScotRail","operator_code":"SR","delay_minutes":0,"where":"Left Garrowhill","cancelled":false,"terminated":false}
