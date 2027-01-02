@@ -1,1 +1,1 @@
-{"train_id":"725C721002","points":[[51.52814,-0.13392]],"calls":[],"origin":"London Euston","destination":"Willesden Tmd","operator":"London Overground","operator_code":"LO","delay_minutes":null,"where":null,"cancelled":false,"terminated":false}
+{"train_id":"725C721002","points":[[51.52814,-0.13392]],"calls":[],"origin":"London Euston","destination":"Willesden Tmd","operator":"London Overground","operator_code":"LO","delay_minutes":0,"where":"Left Camden Junction","cancelled":false,"terminated":false}
